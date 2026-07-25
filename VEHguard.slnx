@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VEHguard.vcxproj" Id="dd6fd96a-f50b-4536-8f9a-1881d1f9a2ad" />
+</Solution>

@@ -1,0 +1,14 @@
+*.exe
+.vs/
+build/
+x64/
+VEHguard/x64/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.recipe
+*.log
+*.exp
+*.lib
+*.vcxproj.user
